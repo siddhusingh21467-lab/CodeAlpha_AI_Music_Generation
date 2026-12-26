@@ -84,7 +84,7 @@ python main.py
 ```
 
 ## 🎯 Internship Task
-**CodeAlpha Internship – Task 3: Music Generation with AI**
+**CodeAlpha Internship  Music Generation with AI**
 
 ## 👨‍💻 Author
 Siddhant Singh
